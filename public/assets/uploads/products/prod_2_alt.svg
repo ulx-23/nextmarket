@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="studioBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F1F5F9"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="scrGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="oledGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#studioBg)"/>
+  <circle cx="490" cy="95" r="150" fill="#38BDF8" opacity="0.06"/>
+  <ellipse cx="300" cy="524" rx="175" ry="20" fill="#0F172A" opacity="0.08"/>
+  <g transform="translate(80,125)">
+                <rect x="52" y="20" width="336" height="222" rx="16" fill="#0F172A" stroke="#334155" stroke-width="4"/>
+                <rect x="64" y="32" width="312" height="194" rx="8" fill="url(#oledGrad)"/>
+                <circle cx="220" cy="39" r="3" fill="#475569"/>
+                <path d="M18 242 H422 L440 264 C440 272 430 276 418 276 H22 C10 276 0 272 0 264 Z" fill="#CBD5E1" stroke="#94A3B8" stroke-width="2"/>
+                <rect x="180" y="242" width="80" height="7" rx="3.5" fill="#64748B"/>
+                <circle cx="165" cy="128" r="56" fill="#38BDF8" opacity="0.28"/>
+                <circle cx="255" cy="120" r="64" fill="#F4511E" opacity="0.28"/>
+            </g>
+  <rect x="34" y="34" rx="10" ry="10" width="136" height="32" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+  <circle cx="52" cy="50" r="4.5" fill="#38BDF8"/>
+  <text x="108" y="55" text-anchor="middle" font-family="Plus Jakarta Sans,Inter,Arial,sans-serif" font-weight="700" font-size="12" fill="#172033">DETAIL VIEW</text>
+</svg>

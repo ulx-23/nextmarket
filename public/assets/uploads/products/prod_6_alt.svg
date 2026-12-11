@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="studioBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F1F5F9"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="scrGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="50%" stop-color="#C2410C"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="oledGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#studioBg)"/>
+  <circle cx="490" cy="95" r="150" fill="#C2410C" opacity="0.06"/>
+  <ellipse cx="300" cy="524" rx="175" ry="20" fill="#0F172A" opacity="0.08"/>
+  <g transform="translate(105,85)">
+                <path d="M135 28 L195 16 L255 28 L345 86 L385 215 L322 236 L295 142 V395 H95 V142 L68 236 L5 215 L45 86 Z" fill="#1E3A5F" stroke="#3F4B36" stroke-width="3" stroke-linejoin="round"/>
+                <path d="M135 28 L195 92 L255 28 L225 12 L195 24 L165 12 Z" fill="#4A5840" stroke="#333F2B" stroke-width="2.5"/>
+                <line x1="195" y1="92" x2="195" y2="395" stroke="#3F4B36" stroke-width="4"/>
+                <rect x="222" y="148" width="52" height="58" rx="8" fill="none" stroke="#E2E8F0" stroke-opacity="0.45" stroke-width="2.5"/>
+                <circle cx="195" cy="135" r="5" fill="#F8FAFC"/><circle cx="195" cy="195" r="5" fill="#F8FAFC"/>
+                <circle cx="195" cy="255" r="5" fill="#F8FAFC"/><circle cx="195" cy="315" r="5" fill="#F8FAFC"/>
+            </g>
+  <rect x="34" y="34" rx="10" ry="10" width="136" height="32" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+  <circle cx="52" cy="50" r="4.5" fill="#C2410C"/>
+  <text x="108" y="55" text-anchor="middle" font-family="Plus Jakarta Sans,Inter,Arial,sans-serif" font-weight="700" font-size="12" fill="#172033">DETAIL VIEW</text>
+</svg>
